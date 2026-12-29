@@ -1,0 +1,59 @@
+{
+  "name": "Feature request",
+  "description": "Suggest an improvement to CC AstroDesk.",
+  "title": "[Feature] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "This form is public. Omit private paths, precise coordinates, keys and backups. For vulnerabilities use [private reporting](https://github.com/MortenHectorDalhoff/CC_AstroDesk/blob/main/SECURITY.md)."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "problem",
+      "attributes": {
+        "label": "What are you trying to do?",
+        "description": "Describe the imaging or review workflow and what gets in the way."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proposal",
+      "attributes": {
+        "label": "Proposed change",
+        "description": "What would you like AstroDesk to do?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "alternatives",
+      "attributes": {
+        "label": "Alternatives or examples",
+        "description": "Describe your workaround or include a redacted mockup."
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "privacy",
+      "attributes": {
+        "label": "Before submitting",
+        "options": [
+          {
+            "label": "I have checked this report and any attachments for sensitive information.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}

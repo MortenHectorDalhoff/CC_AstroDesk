@@ -1,0 +1,92 @@
+{
+  "name": "Bug report",
+  "description": "Report unexpected behaviour in CC AstroDesk.",
+  "title": "[Bug] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "This form is public. Omit private paths, precise coordinates, keys and backups. For vulnerabilities use [private reporting](https://github.com/MortenHectorDalhoff/CC_AstroDesk/blob/main/SECURITY.md)."
+      }
+    },
+    {
+      "type": "input",
+      "id": "version",
+      "attributes": {
+        "label": "AstroDesk version",
+        "description": "See Settings → About. If installation failed, give the installer filename."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "windows",
+      "attributes": {
+        "label": "Windows version",
+        "description": "Include the build if known."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "description": "Start with the panel or action involved. State how often it happens."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Expected result",
+        "description": "What should have happened?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "Actual result",
+        "description": "Include any redacted error message."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "environment",
+      "attributes": {
+        "label": "Additional details",
+        "description": "If relevant, include CPU, GPU, storage type, camera, frame type, or a redacted screenshot."
+      },
+      "validations": {
+        "required": false
+      }
+    },
+    {
+      "type": "checkboxes",
+      "id": "privacy",
+      "attributes": {
+        "label": "Before submitting",
+        "options": [
+          {
+            "label": "I have checked this report and any attachments for sensitive information.",
+            "required": true
+          }
+        ]
+      }
+    }
+  ]
+}
