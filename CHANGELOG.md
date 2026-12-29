@@ -10,6 +10,7 @@ CC AstroDesk is a free Windows application for planning astrophotography session
 
 - Create a project before you have a capture folder. Add a folder later or build the project from files stored in several locations.
 - Find a target by common name or catalogue number using the built-in OpenNGC catalogue. Search online with CDS Sesame or enter J2000 right ascension and declination manually.
+- Leave both coordinates blank to fill them once from the most common valid pair in your first light frames. Blank rotation is filled independently. Later scans preserve all three values. Choose Get coordinates and rotation from files in project settings to review new values before saving.
 - Record your camera, telescope and target rotation. When available, AstroDesk reads equipment and pointing information from FITS headers and uses the mechanical rotator angle if planned rotation is missing.
 - See a representative light frame on each project card. AstroDesk favours accepted exposures and looks for luminance and hydrogen-alpha filters before other filters.
 - Set exposure-time goals for each filter. Track accepted integration time per filter and across the project as you review frames over multiple nights.
@@ -31,6 +32,12 @@ CC AstroDesk is a free Windows application for planning astrophotography session
 - Set a minimum target altitude and usable imaging time for each project. Choose civil, nautical or astronomical twilight and set limits for Moon separation and illumination.
 - Compare target and Moon altitude on an interactive chart. Step between nights, jump to a calendar date or return to tonight.
 - Hover over the chart to see altitude, Moon separation and which observing limits apply at that time. Compare the available imaging window with the weather forecast.
+
+### Send a target to N.I.N.A.
+
+- Use the N.I.N.A controls in the project information panel to send coordinates and planned rotation to the Framing Assistant. Open the assistant once in N.I.N.A. before using it.
+- Preview the project name, coordinates and rotation before replacing the first Deep Sky Object Container's target in a stopped Advanced Sequence. Add a container in N.I.N.A. first if the sequence is empty.
+- Both actions use the Advanced API plugin on the same PC at port 1888. Neither starts a sequence or moves the telescope.
 
 ### Bringing in FITS files
 
