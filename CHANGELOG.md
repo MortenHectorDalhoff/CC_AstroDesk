@@ -1,8 +1,8 @@
 # CC AstroDesk changelog
 
-## Unreleased
+## 0.1.5 - Public beta
 
-### First public release
+### First public beta
 
 CC AstroDesk is a free Windows application for planning astrophotography sessions, reviewing FITS images and tracking integration time across nights. You can start with a target and an observing site, add exposures as you capture them, then export the frames you want to stack.
 
